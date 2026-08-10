@@ -22,7 +22,7 @@ jobs:
     - uses: actions/checkout@v4
       with:
         persist-credentials: false
-    - uses: actions/setup-python@v5
+    - uses: actions/setup-python@v6
       name: Install Python
       with:
           # [[[cog cog.outl(f"python-version: '3.{default_python_minor}'")]]]
@@ -82,9 +82,9 @@ jobs:
           tox_env: py312-full
         - python: '3.13'
           tox_env: py313-full
-        - python: 3.14.0-dev - 3.14
+        - python: '3.14'
           tox_env: py314
-        - python: 3.14t-dev - 3.14t
+        - python: '3.14t'
           tox_env: py314
         - python: 3.10.8
           tox_env: py310-full
@@ -100,7 +100,7 @@ jobs:
     - uses: actions/checkout@v4
       with:
         persist-credentials: false
-    - uses: actions/setup-python@v5
+    - uses: actions/setup-python@v6
       name: Install Python
       with:
         python-version: ${{ matrix.python}}
@@ -125,7 +125,7 @@ jobs:
     - uses: actions/checkout@v4
       with:
         persist-credentials: false
-    - uses: actions/setup-python@v5
+    - uses: actions/setup-python@v6
       name: Install Python
       with:
           # [[[cog cog.outl(f"python-version: '3.{default_python_minor}'")]]]
